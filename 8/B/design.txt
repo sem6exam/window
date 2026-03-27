@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <asp:GridView ID="GridView1" runat="server" AllowPaging="True" AllowSorting="True" AutoGenerateColumns="False" DataKeyNames="S_ID" DataSourceID="SqlDataSource1">
+                <Columns>
+                    <asp:CommandField ShowDeleteButton="True" ShowEditButton="True" />
+                    <asp:BoundField DataField="S_ID" HeaderText="S_ID" ReadOnly="True" SortExpression="S_ID" />
+                    <asp:BoundField DataField="S_NAME" HeaderText="S_NAME" SortExpression="S_NAME" />
+                    <asp:BoundField DataField="S_DEPT" HeaderText="S_DEPT" SortExpression="S_DEPT" />
+                </Columns>
+            </asp:GridView>
+            <asp:SqlDataSource ID="SqlDataSource1" runat="server" ConnectionString="<%$ ConnectionStrings:IT_DATABASEConnectionString %>" DeleteCommand="DELETE FROM [Table_2] WHERE [S_ID] = @S_ID" InsertCommand="INSERT INTO [Table_2] ([S_ID], [S_NAME], [S_DEPT]) VALUES (@S_ID, @S_NAME, @S_DEPT)" SelectCommand="SELECT * FROM [Table_2]" UpdateCommand="UPDATE [Table_2] SET [S_NAME] = @S_NAME, [S_DEPT] = @S_DEPT WHERE [S_ID] = @S_ID">
+                <DeleteParameters>
+                    <asp:Parameter Name="S_ID" Type="Int16" />
+                </DeleteParameters>
+                <InsertParameters>
+                    <asp:Parameter Name="S_ID" Type="Int16" />
+                    <asp:Parameter Name="S_NAME" Type="String" />
+                    <asp:Parameter Name="S_DEPT" Type="String" />
+                </InsertParameters>
+                <UpdateParameters>
+                    <asp:Parameter Name="S_NAME" Type="String" />
+                    <asp:Parameter Name="S_DEPT" Type="String" />
+                    <asp:Parameter Name="S_ID" Type="Int16" />
+                </UpdateParameters>
+            </asp:SqlDataSource>
+        </div>
+    </form>
+</body>
+</html>

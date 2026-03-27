@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <asp:GridView ID="GridView1" runat="server" AllowPaging="True" AllowSorting="True" AutoGenerateColumns="False" DataSourceID="SqlDataSource1">
+                <Columns>
+                    <asp:CommandField ShowSelectButton="True" />
+                    <asp:BoundField DataField="S_DEPT" HeaderText="S_DEPT" SortExpression="S_DEPT" />
+                    <asp:BoundField DataField="S_NAME" HeaderText="S_NAME" SortExpression="S_NAME" />
+                    <asp:BoundField DataField="S_ID" HeaderText="S_ID" SortExpression="S_ID" />
+                </Columns>
+            </asp:GridView>
+            <asp:SqlDataSource ID="SqlDataSource1" runat="server" ConnectionString="<%$ ConnectionStrings:IT_DATABASEConnectionString %>" SelectCommand="SELECT * FROM [ALEX]"></asp:SqlDataSource>
+        </div>
+    </form>
+</body>
+</html>

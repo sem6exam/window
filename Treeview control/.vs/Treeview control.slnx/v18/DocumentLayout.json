@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Omkar\\source\\repos\\Treeview control\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4717F0B6-52F3-4B05-B9EE-D3DCD830C0E5}|Treeview control\\Treeview control.csproj|c:\\users\\omkar\\source\\repos\\treeview control\\treeview control\\xmlfile1.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4717F0B6-52F3-4B05-B9EE-D3DCD830C0E5}|Treeview control\\Treeview control.csproj|solutionrelative:treeview control\\xmlfile1.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4717F0B6-52F3-4B05-B9EE-D3DCD830C0E5}|Treeview control\\Treeview control.csproj|c:\\users\\omkar\\source\\repos\\treeview control\\treeview control\\script\\webform\\python.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{4717F0B6-52F3-4B05-B9EE-D3DCD830C0E5}|Treeview control\\Treeview control.csproj|solutionrelative:treeview control\\script\\webform\\python.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4717F0B6-52F3-4B05-B9EE-D3DCD830C0E5}|Treeview control\\Treeview control.csproj|c:\\users\\omkar\\source\\repos\\treeview control\\treeview control\\script\\webform\\java.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{4717F0B6-52F3-4B05-B9EE-D3DCD830C0E5}|Treeview control\\Treeview control.csproj|solutionrelative:treeview control\\script\\webform\\java.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4717F0B6-52F3-4B05-B9EE-D3DCD830C0E5}|Treeview control\\Treeview control.csproj|c:\\users\\omkar\\source\\repos\\treeview control\\treeview control\\script\\webform\\sample.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{4717F0B6-52F3-4B05-B9EE-D3DCD830C0E5}|Treeview control\\Treeview control.csproj|solutionrelative:treeview control\\script\\webform\\sample.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4717F0B6-52F3-4B05-B9EE-D3DCD830C0E5}|Treeview control\\Treeview control.csproj|c:\\users\\omkar\\source\\repos\\treeview control\\treeview control\\script\\webform\\sample.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4717F0B6-52F3-4B05-B9EE-D3DCD830C0E5}|Treeview control\\Treeview control.csproj|solutionrelative:treeview control\\script\\webform\\sample.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "XMLFile1.xml",
+              "DocumentMoniker": "C:\\Users\\Omkar\\source\\repos\\Treeview control\\Treeview control\\XMLFile1.xml",
+              "RelativeDocumentMoniker": "Treeview control\\XMLFile1.xml",
+              "ToolTip": "C:\\Users\\Omkar\\source\\repos\\Treeview control\\Treeview control\\XMLFile1.xml",
+              "RelativeToolTip": "Treeview control\\XMLFile1.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-03-27T03:37:19.598Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "sample.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Omkar\\source\\repos\\Treeview control\\Treeview control\\Script\\webform\\sample.aspx.cs",
+              "RelativeDocumentMoniker": "Treeview control\\Script\\webform\\sample.aspx.cs",
+              "ToolTip": "C:\\Users\\Omkar\\source\\repos\\Treeview control\\Treeview control\\Script\\webform\\sample.aspx.cs",
+              "RelativeToolTip": "Treeview control\\Script\\webform\\sample.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T03:49:05.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "sample.aspx",
+              "DocumentMoniker": "C:\\Users\\Omkar\\source\\repos\\Treeview control\\Treeview control\\Script\\webform\\sample.aspx",
+              "RelativeDocumentMoniker": "Treeview control\\Script\\webform\\sample.aspx",
+              "ToolTip": "C:\\Users\\Omkar\\source\\repos\\Treeview control\\Treeview control\\Script\\webform\\sample.aspx",
+              "RelativeToolTip": "Treeview control\\Script\\webform\\sample.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-27T03:41:17.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "java.aspx",
+              "DocumentMoniker": "C:\\Users\\Omkar\\source\\repos\\Treeview control\\Treeview control\\Script\\webform\\java.aspx",
+              "RelativeDocumentMoniker": "Treeview control\\Script\\webform\\java.aspx",
+              "ToolTip": "C:\\Users\\Omkar\\source\\repos\\Treeview control\\Treeview control\\Script\\webform\\java.aspx",
+              "RelativeToolTip": "Treeview control\\Script\\webform\\java.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-27T03:40:39.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "python.aspx",
+              "DocumentMoniker": "C:\\Users\\Omkar\\source\\repos\\Treeview control\\Treeview control\\Script\\webform\\python.aspx",
+              "RelativeDocumentMoniker": "Treeview control\\Script\\webform\\python.aspx",
+              "ToolTip": "C:\\Users\\Omkar\\source\\repos\\Treeview control\\Treeview control\\Script\\webform\\python.aspx",
+              "RelativeToolTip": "Treeview control\\Script\\webform\\python.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-27T03:39:29.301Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

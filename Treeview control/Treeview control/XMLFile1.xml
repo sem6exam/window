@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<studentDetails>
+	<Student>
+		<sid>1</sid>
+		<sname>Omkar</sname>
+		<class>FYIT</class>
+	</Student>
+	<Student>
+		<sid>2</sid>
+		<sname>Krishna</sname>
+		<class>SYIT</class>
+	</Student>
+	<Student>
+		<sid>3</sid>
+		<sname>Pradeep</sname>
+		<class>TYIT</class>
+	</Student>
+</studentDetails>
